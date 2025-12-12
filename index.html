@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+      /* Ensures all project images are the same height for a clean grid */
+      .card-img-top {
+        height: 250px;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">PORTFOLIO.</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-light ms-lg-3">Hire Me</a>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="min-vh-100 d-flex align-items-center justify-content-center bg-white pt-5">
+      <div class="container text-center pt-5">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-md-start">
+            <span class="badge bg-primary mb-2">Welcome</span>
+            <h1 class="display-3 fw-bold text-dark">I am a <span class="text-primary">Developer</span></h1>
+            <p class="lead text-secondary my-4">I build accessible, pixel-perfect, secure, and performant web applications using modern technologies.</p>
+            <div class="d-flex gap-2 justify-content-md-start justify-content-center">
+                <a href="#projects" class="btn btn-primary btn-lg px-4">View Work</a>
+                <a href="#contact" class="btn btn-outline-dark btn-lg px-4">Contact Me</a>
+            </div>
+            <div class="mt-4 fs-4 text-secondary">
+                <a href="#" class="text-decoration-none text-secondary me-3"><i class="bi bi-github"></i></a>
+                <a href="#" class="text-decoration-none text-secondary me-3"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="text-decoration-none text-secondary"><i class="bi bi-twitter"></i></a>
+            </div>
+          </div>
+          <div class="col-md-6 mt-5 mt-md-0">
+            <img src="img.png" class="img-fluid rounded-4 shadow-lg" alt="Coding Setup">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-5 bg-light">
+      <div class="container py-5">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center mb-5">
+            <h6 class="text-primary text-uppercase fw-bold">About Me</h6>
+            <h2 class="fw-bold">My Skills & Experience</h2>
+            <p class="text-secondary mt-3">I have over 5 years of experience building software for clients all over the world. Below is a quick overview of my main technical skill sets and technologies I use.</p>
+          </div>
+        </div>
+        
+        <div class="row g-4 text-center">
+            <div class="col-md-3 col-6">
+                <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                    <i class="bi bi-shield-lock fs-1 text-primary"></i>
+                    <h5 class="mt-3">CyberSecurity</h5>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                    <i class="bi bi-database fs-1 text-success"></i>
+                    <h5 class="mt-3">Database</h5>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                    <i class="bi bi-filetype-js fs-1 text-warning"></i>
+                    <h5 class="mt-3">JavaScript</h5>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                    <i class="bi bi-filetype-html fs-1 text-danger"></i>
+                    <h5 class="mt-3">HTML/CSS</h5>
+                </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="py-5 bg-white">
+      <div class="container py-5">
+        <div class="text-center mb-5">
+            <h6 class="text-primary text-uppercase fw-bold">Portfolio</h6>
+            <h2 class="fw-bold">Recent Projects</h2>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=80" class="card-img-top" alt="E-Commerce Website">
+                    <div class="card-body">
+                        <span class="badge bg-light text-dark border mb-2">E-Commerce</span>
+                        <h5 class="card-title fw-bold">Online Store</h5>
+                        <p class="card-text text-secondary">A full-featured shopping cart application built with React and Stripe payments.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary stretched-link">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80" class="card-img-top" alt="Dashboard Analytics">
+                    <div class="card-body">
+                        <span class="badge bg-light text-dark border mb-2">Design</span>
+                        <h5 class="card-title fw-bold">Dashboard UI</h5>
+                        <p class="card-text text-secondary">A clean, responsive admin dashboard template using Bootstrap components.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary stretched-link">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800&q=80" class="card-img-top" alt="Fitness Tracker">
+                    <div class="card-body">
+                        <span class="badge bg-light text-dark border mb-2">Mobile App</span>
+                        <h5 class="card-title fw-bold">Fitness Tracker</h5>
+                        <p class="card-text text-secondary">Cross-platform mobile application for tracking workouts and nutrition.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary stretched-link">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-light">
+      <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <div class="card border-0 shadow p-4">
+                    <div class="card-body">
+                        <h3 class="fw-bold mb-4 text-center">Get In Touch</h3>
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" class="form-control bg-light" id="name" placeholder="John Doe">
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email address</label>
+                                <input type="email" class="form-control bg-light" id="email" placeholder="name@example.com">
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control bg-light" id="message" rows="4" placeholder="How can I help you?"></textarea>
+                            </div>
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2024 Your Name. Built with Bootstrap.</p>
+            <small class="text-white-50">All Rights Reserved.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  </body>
+</html>
